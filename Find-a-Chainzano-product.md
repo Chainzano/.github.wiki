@@ -1,0 +1,4 @@
+1. To plan GPU capacity, set quotas, or monitor use across Kubernetes and Slurm, see [Argentum AI](https://chainzano.com/products/argentum-ai).
+2. To register compute nodes, prepare models, run training, or deploy inference, see [NAIM](https://chainzano.com/products/naim). For events and risk forecasts from hosts and clusters, see [NAIM Sentinel](https://chainzano.com/products/naim-sentinel).
+3. For distributed file storage and records of changes, see [ExtraChain](https://chainzano.com/products/extrachain). For decentralized network routing, see [RaccoonLine](https://chainzano.com/products/raccoonline). For sign-in and control of identity data, see [NexPort](https://chainzano.com/products/nexport).
+4. For GPU clusters, storage, and network integration, see the [hardware services](https://chainzano.com/hardware). For the extended product descriptions and contact details, see the [Chainzano profile](https://github.com/Chainzano).

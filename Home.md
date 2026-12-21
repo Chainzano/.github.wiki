@@ -9,4 +9,4 @@ The [organization profile](https://github.com/Chainzano) has an overview of Chai
 - [Find a NAIM repository](https://github.com/Chainzano/.github/wiki/Find-a-NAIM-repository)
 - [Find a Chainzano product](https://github.com/Chainzano/.github/wiki/Find-a-Chainzano-product)
 
-[Profile source](https://github.com/Chainzano/.github/blob/main/profile/README.md) · [NAIM](https://github.com/Chainzano/naim-node) · [Chainzano repositories](https://github.com/Chainzano?tab=repositories)
+[Profile source](https://github.com/Chainzano/.github/blob/main/profile/README.md) · [NAIM](https://github.com/Chainzano/naim-core) · [Chainzano repositories](https://github.com/Chainzano?tab=repositories)
